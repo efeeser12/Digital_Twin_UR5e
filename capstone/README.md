@@ -12,7 +12,6 @@ It models a UR5e pick-and-place cell and produces a catalog of trajectory candid
 1. Open MATLAB in the repository root.
 2. In `main.m`, set the scenario: `scenario = "A";` (compact cell) or `scenario = "B";` (wide cell).
 3. Run `main.m`. Run it once for each scenario.
-4. *(Optional)* After the optimization team sends `catalog/secilen_konfigurasyonlar.csv`, run `week11_replay.m`.
 
 Every number used by the code (robot limits, cell layout, candidate levels, motor parameters) is defined in **`params.m`**. Change parameters there only.
 
